@@ -1,6 +1,7 @@
 # Local data captured by the poller
 events.jsonl
 *.jsonl
+local_output/
 
 # Secrets — never commit keys or tokens
 .env
