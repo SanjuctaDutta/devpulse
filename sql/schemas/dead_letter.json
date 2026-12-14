@@ -1,0 +1,6 @@
+[
+  {"name": "error_stage", "type": "STRING", "mode": "REQUIRED", "description": "parse | validate | llm"},
+  {"name": "error_message", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "raw_payload", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "failed_at", "type": "TIMESTAMP", "mode": "REQUIRED"}
+]

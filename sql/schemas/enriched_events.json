@@ -1,0 +1,13 @@
+[
+  {"name": "event_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "event_type", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "repo_name", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "created_at", "type": "TIMESTAMP", "mode": "REQUIRED"},
+  {"name": "type", "type": "STRING", "mode": "REQUIRED", "description": "bug | feature | question | docs | security"},
+  {"name": "area", "type": "STRING", "mode": "REQUIRED", "description": "login | performance | crash | installation | ui | compatibility | other"},
+  {"name": "sentiment", "type": "FLOAT64", "mode": "NULLABLE", "description": "-1 (angry) to 1 (happy)"},
+  {"name": "summary", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "model_name", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "prompt_version", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "enriched_at", "type": "TIMESTAMP", "mode": "NULLABLE"}
+]

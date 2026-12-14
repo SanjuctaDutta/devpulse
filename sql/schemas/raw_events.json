@@ -1,0 +1,10 @@
+[
+  {"name": "event_id", "type": "STRING", "mode": "REQUIRED", "description": "GitHub event id, the dedupe key"},
+  {"name": "event_type", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "action", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "repo_name", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "actor_login", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "created_at", "type": "TIMESTAMP", "mode": "REQUIRED", "description": "When the post was written (event time)"},
+  {"name": "text", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "ingested_at", "type": "TIMESTAMP", "mode": "NULLABLE"}
+]
