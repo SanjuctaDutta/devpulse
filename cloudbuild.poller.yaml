@@ -1,0 +1,8 @@
+# Builds the poller image with ingestion/Dockerfile (used by `make build-poller`).
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: ["build", "-f", "ingestion/Dockerfile", "-t", "${_IMAGE}", "."]
+images:
+  - "${_IMAGE}"
+substitutions:
+  _IMAGE: unset
