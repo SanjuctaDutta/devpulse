@@ -1,0 +1,32 @@
+# Local data captured by the poller
+events.jsonl
+*.jsonl
+
+# Secrets — never commit keys or tokens
+.env
+*.env
+*.pem
+*-key.json
+service-account*.json
+credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
